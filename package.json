@@ -1,0 +1,30 @@
+{
+  "name": "@fravanta/eu-82-fragrance-allergens-reference",
+  "version": "1.1.0",
+  "description": "Open-source JSON/CSV dataset and threshold screening utility for the 80 active Annex III fragrance allergen entries under Commission Regulation (EU) 2023/1545 (EU 82 fragrance allergens).",
+  "type": "module",
+  "main": "./src/screen-allergens.mjs",
+  "exports": {
+    ".": "./src/screen-allergens.mjs",
+    "./json": "./data/eu-82-allergens.json"
+  },
+  "scripts": {
+    "test": "node --test tests/validate.test.mjs"
+  },
+  "keywords": [
+    "eu-82-allergens",
+    "regulation-2023-1545",
+    "fragrance-allergens",
+    "perfume-compliance",
+    "cpnp",
+    "inci",
+    "ifra",
+    "fravanta"
+  ],
+  "homepage": "https://fravanta.com/resources/eu-82-fragrance-allergens-perfume-compliance/",
+  "author": "Fravanta (Guangzhou Baihushan Hehuang Pharmaceutical Co., Ltd.)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

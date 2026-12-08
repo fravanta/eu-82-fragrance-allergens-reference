@@ -1,0 +1,81 @@
+annex_iii_entry,inci_name,status,source_kind,accord_family,leave_on_threshold_pct,leave_on_threshold_ppm,rinse_off_threshold_pct,rinse_off_threshold_ppm,common_fragrance_context
+45,Benzyl Alcohol,legacy,chemical,floral,0.001,10,0.01,100,"Jasmine, ylang-ylang, solvent & floral accords"
+67,Amyl Cinnamal,legacy,chemical,floral,0.001,10,0.01,100,Classic jasmine & white-floral accords
+69,Cinnamyl Alcohol,legacy,chemical,gourmand,0.001,10,0.01,100,"Hyacinth, balsamic & spicy-floral blends"
+70,Citral,legacy,chemical,citrus,0.001,10,0.01,100,"Grouped (Citral, Geranial, Neral) · lemon, verbena, lemongrass"
+71,Eugenol,legacy,chemical,gourmand,0.001,10,0.01,100,"Clove, carnation, warm amber & oriental perfumes"
+72,Hydroxycitronellal,legacy,chemical,floral,0.001,10,0.01,100,Muguet (lily of the valley) & fresh florals
+73,Isoeugenol,legacy,chemical,gourmand,0.001,10,0.01,100,"Spiced floral, clove & vintage oriental bases"
+74,Amylcinnamyl Alcohol,legacy,chemical,floral,0.001,10,0.01,100,Soft floral & jasmine modifiers
+75,Benzyl Salicylate,legacy,chemical,floral,0.001,10,0.01,100,"Solar florals, skin musks & fixative blends"
+76,Cinnamal,legacy,chemical,gourmand,0.001,10,0.01,100,"Cinnamon bark, warm spicy & gourmand blends"
+77,Coumarin,legacy,chemical,gourmand,0.001,10,0.01,100,"Tonka bean, fougère, lavender & sweet amber Extraits"
+78,Geraniol,legacy,chemical,floral,0.001,10,0.01,100,"Rose, geranium, citronella & fresh citrus-florals"
+80,Anise Alcohol,legacy,chemical,gourmand,0.001,10,0.01,100,"Powdery floral, sweet vanilla & anise accents"
+81,Benzyl Cinnamate,legacy,chemical,gourmand,0.001,10,0.01,100,"Peru balsam, benzoin & amber-resinous dry-downs"
+82,Farnesol,legacy,chemical,floral,0.001,10,0.01,100,"Neroli, rose, muguet & natural floral absolutes"
+84,Linalool,legacy,chemical,herbal,0.001,10,0.01,100,"Lavender, bergamot, coriander & most fine fragrances"
+85,Benzyl Benzoate,legacy,chemical,gourmand,0.001,10,0.01,100,"Balsamic fixatives, ylang-ylang & heavy Extraits"
+86,Citronellol,legacy,chemical,floral,0.001,10,0.01,100,"Rose, geranium, neroli & clean floral sprays"
+87,Hexyl Cinnamal,legacy,chemical,floral,0.001,10,0.01,100,"Jasmine, chamomile & commercial floral accords"
+88,Limonene,legacy,chemical,citrus,0.001,10,0.01,100,"Bergamot, orange, lemon, mandarin & fresh top notes"
+89,Methyl 2-Octynoate,legacy,chemical,herbal,0.001,10,0.01,100,Violet leaf & green crisp accents
+90,Alpha-Isomethyl Ionone,legacy,chemical,floral,0.001,10,0.01,100,"Iris, violet, powdery musk & woody-floral hearts"
+91,Evernia Prunastri Extract,legacy,natural,woody,0.001,10,0.01,100,Oakmoss · chypre & classic fougère structures
+92,Evernia Furfuracea Extract,legacy,natural,woody,0.001,10,0.01,100,Treemoss · earthy woody & mossy accords
+109,Pinus Mugo,new2026,natural,woody,0.001,10,0.01,100,Dwarf pine needle oil · alpine & forest accords
+114,Pinus Pumila,new2026,natural,woody,0.001,10,0.01,100,Siberian pine oil · coniferous & aromatic notes
+122,Cedrus Atlantica Oil/Extract,new2026,natural,woody,0.001,10,0.01,100,Atlas cedarwood · dry woody & amber-woody bases
+124,Turpentine,new2026,natural,woody,0.001,10,0.01,100,Pine-derived terpene fractions & resinous woods
+131,Alpha-Terpinene,new2026,chemical,herbal,0.001,10,0.01,100,"Tea tree, marjoram, cardamom & citrus oils"
+133,Terpinolene,new2026,chemical,herbal,0.001,10,0.01,100,"Pine, lime, nutmeg & crisp herbal citrus tops"
+154,Myroxylon Pereirae Oil/Extract,new2026,natural,gourmand,0.001,10,0.01,100,Peru balsam · warm vanilla-resinous amber bases
+157,Rose Ketones,new2026,chemical,floral,0.001,10,0.01,100,"Grouped damascones & damascenones · rose, fruity & tobacco notes"
+175,3-Propylidenephthalide,new2026,chemical,herbal,0.001,10,0.01,100,"Celery, lovage & niche green-spicy accents"
+196,Lippia Citriodora Absolute,new2026,natural,citrus,0.001,10,0.01,100,Lemon verbena absolute · sparkling citrus colognes
+324,Methyl Salicylate,new2026,chemical,herbal,0.001,10,0.01,100,"Wintergreen, tuberose, ylang-ylang & minty nuances"
+327,Acetyl Cedrene,new2026,chemical,woody,0.001,10,0.01,100,Vertofix · cedar-amber backbone in modern EDPs
+328,Amyl Salicylate,new2026,chemical,herbal,0.001,10,0.01,100,"Clover, fougère & clean solar-floral accords"
+329,Anethole,new2026,chemical,herbal,0.001,10,0.01,100,"Star anise, fennel & licorice-gourmand nuances"
+330,Benzaldehyde,new2026,chemical,gourmand,0.001,10,0.01,100,"Cherry, bitter almond & marzipan gourmand Extraits"
+331,Camphor,new2026,chemical,herbal,0.001,10,0.01,100,"Rosemary, lavender, eucalyptus & aromatic fougères"
+332,Beta-Caryophyllene,new2026,chemical,woody,0.001,10,0.01,100,"Black pepper, clove, patchouli & woody-spicy blends"
+333,Carvone,new2026,chemical,herbal,0.001,10,0.01,100,"Spearmint, caraway & crisp aromatic-green tops"
+334,Dimethyl Phenethyl Acetate,new2026,chemical,floral,0.001,10,0.01,100,"Fruity rose, plum & lush floral hearts"
+335,Hexadecanolactone,new2026,chemical,gourmand,0.001,10,0.01,100,Macrocyclic musk & soft skin-scent fixatives
+336,Hexamethylindanopyran,new2026,chemical,gourmand,0.001,10,0.01,100,Galaxolide · clean white musk in EDPs & hair mists
+337,Linalyl Acetate,new2026,chemical,citrus,0.001,10,0.01,100,"Bergamot, lavender, clary sage & fresh citrus openings"
+338,Menthol,new2026,chemical,herbal,0.001,10,0.01,100,"Peppermint, cooling body mists & fresh sport sprays"
+339,Trimethylcyclopentenyl Methylisopentenol,new2026,chemical,woody,0.001,10,0.01,100,Sandalore-type creamy sandalwood aroma chemicals
+340,Salicylaldehyde,new2026,chemical,gourmand,0.001,10,0.01,100,"Almond, spicy floral & sweet aromatic nuances"
+341,Santalol,new2026,chemical,woody,0.001,10,0.01,100,Alpha/beta-santalol · natural sandalwood & woody Extraits
+342,Sclareol,new2026,chemical,herbal,0.001,10,0.01,100,Clary sage & ambergris-woody precursor blends
+343,Terpineol,new2026,chemical,floral,0.001,10,0.01,100,"Lilac, pine, petitgrain & citrus essential oils"
+344,Tetramethyl Acetyloctahydronaphthalenes,new2026,chemical,woody,0.001,10,0.01,100,Iso E Super · velvet woody backbone in most modern perfumes
+345,Trimethylbenzenepropanol,new2026,chemical,floral,0.001,10,0.01,100,Majantol · fresh muguet & clean floral diffusers
+346,Vanillin,new2026,chemical,gourmand,0.001,10,0.01,100,"Vanilla, caramel, amber & high-load gourmand Extraits"
+347,Cananga Odorata Oil/Extract,new2026,natural,floral,0.001,10,0.01,100,Ylang-ylang oil/absolute · exotic solar-floral hearts
+348,Cinnamomum Cassia Leaf Oil,new2026,natural,gourmand,0.001,10,0.01,100,Cassia leaf oil · warm spiced amber blends
+349,Cinnamomum Zeylanicum Bark Oil,new2026,natural,gourmand,0.001,10,0.01,100,Ceylon cinnamon bark oil · spicy & oriental perfumes
+350,Citrus Aurantium Flower Oil,new2026,natural,citrus,0.001,10,0.01,100,Neroli & bitter orange blossom · Mediterranean colognes
+351,Citrus Aurantium Peel Oil,new2026,natural,citrus,0.001,10,0.01,100,Sweet & bitter orange peel oils · citrus top notes
+352,Citrus Aurantium Bergamia Peel Oil,new2026,natural,citrus,0.001,10,0.01,100,Bergamot oil (including FCF grades) · classic EDP openings
+353,Citrus Limon Peel Oil,new2026,natural,citrus,0.001,10,0.01,100,Lemon peel oil · sparkling citrus & unisex fresh sprays
+354,Lemongrass Oil,new2026,natural,citrus,0.001,10,0.01,100,"Cymbopogon oils · spa mists, citrus & body washes"
+355,Eucalyptus Globulus Oil,new2026,natural,herbal,0.001,10,0.01,100,Eucalyptus oil · wellness mists & botanical cleansers
+356,Eugenia Caryophyllus Oil,new2026,natural,gourmand,0.001,10,0.01,100,Clove bud/leaf/stem oil · warm spicy & oud accords
+357,Jasmine Oil/Extract,new2026,natural,floral,0.001,10,0.01,100,Jasminum grandiflorum & officinale · luxury white florals
+358,Juniperus Virginiana Oil,new2026,natural,woody,0.001,10,0.01,100,Virginia cedarwood oil · smoky & pencil-shaving woods
+359,Laurus Nobilis Leaf Oil,new2026,natural,herbal,0.001,10,0.01,100,Bay laurel oil · spicy aromatic & masculine fougères
+360,Lavandula Oil/Extract,new2026,natural,herbal,0.001,10,0.01,100,"Lavender & lavandin oils · aromatic, fougère & sleep mists"
+361,Mentha Piperita Oil,new2026,natural,herbal,0.001,10,0.01,100,Peppermint oil · fresh botanical & hair/body washes
+362,Mentha Viridis Leaf Oil,new2026,natural,herbal,0.001,10,0.01,100,Spearmint oil · crisp green-herbal colognes
+363,Narcissus Extract,new2026,natural,floral,0.001,10,0.01,100,Narcissus poeticus/jonquilla · niche green florals
+364,Pelargonium Graveolens Flower Oil,new2026,natural,floral,0.001,10,0.01,100,Rose geranium oil · rosy-green & unisex botanicals
+365,Pogostemon Cablin Oil,new2026,natural,woody,0.001,10,0.01,100,"Patchouli oil · chypre, oud & woody-amber dry-downs"
+366,Rose Flower Oil/Extract,new2026,natural,floral,0.001,10,0.01,100,Rosa damascena/centifolia oils & absolutes · fine florals
+367,Santalum Album Oil,new2026,natural,woody,0.001,10,0.01,100,Indian sandalwood oil · luxury woody & niche Extraits
+368,Eugenyl Acetate,new2026,chemical,gourmand,0.001,10,0.01,100,Clove & warm spicy-floral modifiers
+369,Geranyl Acetate,new2026,chemical,floral,0.001,10,0.01,100,"Rose, neroli, lavender & fruity-floral hearts"
+370,Isoeugenyl Acetate,new2026,chemical,gourmand,0.001,10,0.01,100,Carnation & warm balsamic-floral accents
+371,Pinene,new2026,chemical,woody,0.001,10,0.01,100,"Grouped alpha/beta-pinene · pine, juniper, citrus & herbal oils"
