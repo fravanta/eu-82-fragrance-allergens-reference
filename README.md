@@ -82,6 +82,19 @@ print(f"New 2023/1545 natural extracts: {len(natural_new)}")
 
 ---
 
+## Multilingual Web Lookup & Compliance Guides (6 Languages)
+
+| Language | EU 82 Allergens Interactive Lookup | Export Documentation Checklist | Private Label OEM Hub |
+| --- | --- | --- | --- |
+| **English (`en`)** | [EU 82 Fragrance Allergens Tool](https://fravanta.com/resources/eu-82-fragrance-allergens-perfume-compliance/) | [Compliance Documentation](https://fravanta.com/manufacturing/documentation/) | [Private Label Perfume](https://fravanta.com/private-label-perfume/) |
+| **Deutsch (`de`)** | [EU-82-Duftstoffallergene Prüfer](https://fravanta.com/de/resources/eu-82-fragrance-allergens-perfume-compliance/) | [Export-Dokumentation](https://fravanta.com/de/manufacturing/documentation/) | [Private Label Parfüm](https://fravanta.com/de/private-label-perfume/) |
+| **Français (`fr`)** | [Outil 82 Allergènes UE (2023/1545)](https://fravanta.com/fr/resources/eu-82-fragrance-allergens-perfume-compliance/) | [Documentation Export](https://fravanta.com/fr/manufacturing/documentation/) | [Parfum Marque Blanche](https://fravanta.com/fr/private-label-perfume/) |
+| **Español (`es`)** | [Buscador 82 Alérgenos UE](https://fravanta.com/es/resources/eu-82-fragrance-allergens-perfume-compliance/) | [Documentación de Exportación](https://fravanta.com/es/manufacturing/documentation/) | [Perfumes Marca Blanca](https://fravanta.com/es/private-label-perfume/) |
+| **Português (`pt`)** | [Verificador 82 Alérgenos UE](https://fravanta.com/pt/resources/eu-82-fragrance-allergens-perfume-compliance/) | [Documentação de Exportação](https://fravanta.com/pt/manufacturing/documentation/) | [Perfume Private Label](https://fravanta.com/pt/private-label-perfume/) |
+| **العربية (`ar`)** | [قائمة 82 مسبباً للحساسية الأوروبية](https://fravanta.com/ar/resources/eu-82-fragrance-allergens-perfume-compliance/) | [امتثال الخليج (SFDA / Montaji)](https://fravanta.com/ar/resources/gcc-dubai-saudi-perfume-compliance-manufacturing/) | [تصنيع عطور بعلامة خاصة](https://fravanta.com/ar/private-label-perfume/) |
+
+---
+
 ## Regulatory & Legal Disclaimer
 
 This repository is provided strictly as an open engineering and label-planning checklist for perfumers, cosmetic brands, importers, and safety teams. It does **not** constitute legal advice, a Cosmetic Product Safety Report (CPSR), or an EU CPNP notification. Always verify exact INCI grouped naming, CAS/EC numbers, isomers, impurities, and market-specific updates against the official **EUR-Lex** text of **Commission Regulation (EU) 2023/1545** and your appointed **EU Responsible Person / qualified Safety Assessor**. Great Britain (OPSS / SCPN) maintains separate post-Brexit allergen rules from the EU-27 and Northern Ireland.
